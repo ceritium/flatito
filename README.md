@@ -1,5 +1,12 @@
 # Flatito: Grep for YAML and JSON files
 
+<a href="https://pulso.run/?utm_source=github&utm_medium=readme&utm_campaign=flatito">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/sponsor-pulso-dark.svg">
+    <img alt="Sponsored by Pulso: your data already knows what went wrong. Pulso runs your SQL on a schedule, opens a signal when something needs attention, and walks the right person through fixing it." src="docs/sponsor-pulso-light.svg" width="830">
+  </picture>
+</a>
+
 A kind of grep for YAML and JSON files. It allows you to search by key or value and get the matching entries with their line numbers.
 
 ![Example](docs/screenshot.png)
